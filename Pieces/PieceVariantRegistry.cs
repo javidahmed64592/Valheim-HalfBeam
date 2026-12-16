@@ -6,9 +6,9 @@ namespace HalfBeam.Pieces;
 /// The single place to edit when adding pieces. Entries follow the order of their source pieces in the
 /// vanilla hammer, so the Architecture tab lists the shortened pieces in the same order as the originals
 /// (sources the hammer doesn't list sit next to their family); each source's variants go from longest to
-/// shortest. Use <c>valheim-assets</c> to read the hammer's piece order when adding pieces.
+/// shortest. Use <c>modkit</c> to read the hammer's piece order when adding pieces.
 /// Pieces with trims or patterns have a <see cref="MeshCut"/>: positions along the snap axis from the centre,
-/// found and checked with Valheim-AssetTools (<c>valheim-assets cut &lt;source&gt; --factor &lt;f&gt;</c>).
+/// found and checked with Valheim-ModKit (<c>modkit cut &lt;source&gt; --factor &lt;f&gt;</c>).
 /// </summary>
 internal static class PieceVariantRegistry
 {

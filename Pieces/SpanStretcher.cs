@@ -7,7 +7,7 @@ namespace HalfBeam.Pieces;
 /// <summary>
 /// Shortens a mesh by scaling it along the beam everywhere except a kept span, which only moves.
 /// Nothing is removed, so there's no seam: used where the wood's grain runs the whole length but one
-/// feature (a band) must keep its size. Mirrors <c>keep_positions</c> in <c>valheim_assettools/cut.py</c>.
+/// feature (a band) must keep its size. Mirrors <c>keep_positions</c> in <c>valheim_modkit/cut.py</c>.
 /// </summary>
 /// <param name="center">Centre between the snap points, in the prefab root's space.</param>
 /// <param name="axis">Unit direction along the beam.</param>
