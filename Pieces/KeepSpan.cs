@@ -4,7 +4,7 @@ namespace HalfBeam.Pieces;
 /// A span along the beam that keeps its real size while the rest of the visual meshes is scaled to fit,
 /// for pieces with one feature to protect (the dvergr pole's copper band) on wood that can't be cut cleanly.
 /// Positions are metres along the beam axis (from the first snap point towards the second), measured from
-/// the centre between the snap points. Values come from Valheim-AssetTools: <c>valheim-assets cut --keep</c>.
+/// the centre between the snap points. Values come from Valheim-ModKit: <c>modkit cut --keep</c>.
 /// </summary>
 internal sealed class KeepSpan(float start, float end)
 {

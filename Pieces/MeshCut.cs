@@ -3,7 +3,7 @@ namespace HalfBeam.Pieces;
 /// <summary>
 /// A slab to cut out of a piece's mesh instead of scaling it, so trims and patterns keep their size.
 /// Positions are metres along the beam axis (from the first snap point towards the second), measured from
-/// the centre between the snap points. Values come from Valheim-AssetTools: <c>valheim-assets cut</c>.
+/// the centre between the snap points. Values come from Valheim-ModKit: <c>modkit cut</c>.
 /// </summary>
 internal sealed class MeshCut(float start, float end, float scale = 1f)
 {

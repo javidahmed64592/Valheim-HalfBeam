@@ -215,7 +215,7 @@ internal static class PieceVariantFactory
     /// The beam's axis from its snap points: the line between them when there are two, or, with more (the
     /// log beam has a top and bottom snap point at each end), the local axis along which they spread
     /// furthest, through the middle of their bounding box (or along an explicit axis). Matches <c>Prefab.beam_axis</c> in
-    /// Valheim-AssetTools, so the cut positions found there line up.
+    /// Valheim-ModKit, so the cut positions found there line up.
     /// </summary>
     private static (Vector3 Center, Vector3 Axis, float Length) SnapFrame(List<Transform> snaps, SnapAxis? along)
     {

@@ -10,7 +10,7 @@ namespace HalfBeam.Pieces;
 /// Triangles crossing a plane are clipped to it; triangles inside the slab are dropped; everything past the
 /// slab slides back by its length. The result is then (optionally) squashed along the beam and moved to where
 /// the shortened piece sits, matching how <see cref="PieceVariantFactory"/> maps the snap points.
-/// Mirrors <c>valheim_assettools/cut.py</c>, where the cut positions are chosen and checked.
+/// Mirrors <c>valheim_modkit/cut.py</c>, where the cut positions are chosen and checked.
 /// </summary>
 /// <param name="center">Centre between the snap points, in the prefab root's space.</param>
 /// <param name="axis">Unit direction from the first snap point to the second.</param>
